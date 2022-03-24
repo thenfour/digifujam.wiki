@@ -17,14 +17,22 @@ Welcome to the digifujam wiki!
 
 # synthesizer usage
 
+# radio
+
 # persistent identity
+
+# user roles, performances, moderation
+
+# moderation features
 
 # discord integration
 
 # hotkeys
 
-# moderation features
+# error reporting features
 
-# latency on Windows 10
+# latency
+## monitoring
+## Windows 10
 
 go to control panel sound settings, select device, "configure", and make sure you're on Stereo (not surround).
