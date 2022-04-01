@@ -15,6 +15,10 @@ Welcome to the digifujam wiki!
 
 # sequencer
 
+# quantization
+
+# room patches
+
 # synthesizer usage
 
 # radio
