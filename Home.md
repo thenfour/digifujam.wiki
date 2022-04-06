@@ -63,6 +63,17 @@ This would be good for bass lines, where the base note is very important to chan
 
 ## Spread Mode
 
+The chord you play on your keyboard gets stretched to fill the notes specified in the sequencer. So the bottom note that appears in the sequence will be the bottom note you're holding on your keyboard. And the top note will be the top note. And everything in between is interpolated.
+
+Example:
+
+* Sequence is `C4 D4 E4`. You hold on your keyboard `A#4 F5 A#5`. The output will be `A#4 F5 A#5`. `C4` gets mapped to your lowest note, which is `A#4`, etc.
+* Sequence is `C4 D4`. You hold on your keyboard `E4 G4 B4`. The output will be `E4 B4`. The lowest and highest notes got mapped, but the sequence doesn't contain any middle note so the `G4` gets removed.
+* Sequence is `C4 D4 E4 G4`. You hold on your keyboard `C#4 D#4`. The output will be `C#4 D#4`.
+
+The concept of "lowest note in the sequence" and "highest note in the sequence" are across the entire pattern, not just each vertical chord.
+
+
 ## Fill Upwards Mode
 
 ## Fill Downwards Mode
