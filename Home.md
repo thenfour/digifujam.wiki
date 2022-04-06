@@ -118,6 +118,31 @@ I haven't found a good use for this but it's here for completeness.
 Outputs the exact chord you're playing on your keyboard, for every note of the sequenced pattern. Basically you get what you're playing, but snapped to the rhythm of the sequencer. It's effectively a quantizer.
 
 
+# Sequencer Mapping Sidechaining
+
+When the sequencer is in an arpeggiator mode, or otherwise wants MIDI input to perform mapping (i.e. anything that's not normal `Sequencer mode`), you have the option of side-chaining that MIDI input to a different instrument. In other words, you can make a sequence in 1 instrument, and have it be controlled by another.
+
+A specific practical example: Someone is playing big piano chords but you can't keep up. You take the bass instrument, make a simple sequence and set it up as `Transp Chord Scale`, and then sidechain it to the piano. Now your bassline is playing in perfect harmony with the piano.
+
+There are a couple ways to do this.
+
+First, the least obvious but most useful: <kbd>SHIFT<kbd>+<kbd>Click</kbd> the little blue sequencer indicator to set the seq sidechain to the instrument you're holding. It will switch from blue to red, and you now feed MIDI input to that sequencer. This only is available when all of the following conditions pass:
+
+1. You're controlling an instrument
+2. The other instrument is not being controlled by anyone
+3. The other instrument's sequencer is ready to play and configured with a mode which accepts MIDI input (its indicator will be blue in this case).
+
+![image](https://user-images.githubusercontent.com/3672094/161995968-53c161fc-d29a-4dd9-a688-53fe1af572a4.png)
+
+See above:
+
+* Acoustic pianos has a dotted border: This means it's a sidechain input source.
+* Electric Pianos is in sequencer mode (green indicator); cannot be sidechained.
+* Acoustic guitars has a gray indicator meaning the sequencer is turned off
+* Electric Guitars has a blue indicator so it can be sidechained by <kbd>SHIFT<kbd>+<kbd>Click</kbd>
+* Brass Solo has a red indicator; its input is sidechained (in this example, from Acoustic pianos)
+
+
 # Sequencer Latching Modes
 
 All the arpeggiation / mapping modes except `Sequencer mode` depend on you playing your keyboard for MIDI input, in order to perform a mapping. There are various ways of "holding" or "latching" the notes you're playing, so you can take your hand off the keyboard and keep your mapping going.
