@@ -73,6 +73,10 @@ Example:
 
 The concept of "lowest note in the sequence" and "highest note in the sequence" are across the entire pattern, not just each vertical chord.
 
+Closely related to `Chord Scale` mode, but some significant differences.
+
+* PROS: This mode lets you effectively replace a voicing with your own, so you have more control over the output.
+* CONS: It does not play as nicely with any "`transposing`" mode, because the base note will get included in the voicing. In that case better to use `Chord Scale`, `Transposing Chord Scale`, `Fill Up`, or `Fill Down` modes.
 
 ## Fill Upwards Mode
 
