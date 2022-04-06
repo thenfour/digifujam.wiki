@@ -18,7 +18,7 @@ Welcome to the digifujam wiki!
 # Sequencer Arpeggiator Modes
 
 A step sequencer is not an arpeggiator, but 7jam's sequencer is flexible enough that it can be transformed to do an arpeggiator's job,
-and much more. The green area of the sequencer is where this is configured.
+and a lot of things in between. The green area of the sequencer toolbar is where this is configured.
 
 The main parameter here is `MODE`
 
@@ -80,14 +80,42 @@ Closely related to `Chord Scale` mode, but some significant differences.
 
 ## Fill Upwards Mode
 
+This is getting closer to arpeggiator territory. Notes that you hold on your keyboard are mapped to notes in the sequencer, from bottom to top, one by one. And when the sequence runs out of held notes, it repeats your chord up an octave. Because sequences tend to have more notes than you're playing live, this tends to spread your notes over a wide range. When that happens, things shift octaves to center over the original notes.
+
+Examples:
+
+* Sequence: `C4 D4 E4`, You play on your keyboard `F4 G4 A4`. Output: `F4 G4 A4`. All 3 notes got mapped in sequence to your playing notes, from lowest to highest.
+* Sequence: `C4 D4 E4`. You play on your keyboard `F4 G4`. Output: `F4 G4 F5`. The first 2 notes got mapped as above. But `E4` wraps back around to the first note you're playing (`F4`), and it gets placed up an octave. Thus `F5`.
+* Sequence: `C4 D4 E4 F4 G4 A4`. You play on your keyboard `F4 G4`. Output: `F3 G3 F4 G4 F5 G5`. Your mapped notes start to extend pretty high, so 7jam shifts the output down an octave to center over the original notes.
+
+This would be fine for bass lines, almost acting like the `Transposing` modes without having to specify a base note. But it breaks down if the base note is somewhere in the middle of the pattern. Therefore I don't recommend it for bass lines. There, better to use `Transposing Chord Scale` or just `Transposing Sequence`.
+
+This is more suited as an arpeggiator mode, which follows the sequenced shape closely, and allows octave repetition.
+
 ## Fill Downwards Mode
+
+This is exactly the same as `Fill upwards` mode, except the mapping happens from top to bottom. There won't really be much difference in the overall behavior except it will be clearer what the top note is.
 
 ## Arpeggiator modes
 
+All of the `Arpeggiator: ` modes completely ignore the notes in the sequencer. They just use the shape and rhythm of the sequenced pattern to play the notes you're holding, in a predetermined order.
+
+It's far from static though, because polyphony and note length in the sequence can produce pretty rich stuff you'll never get out of a real arpeggiator.
+
+And with the octave restrict mode, it becomes even more dynamic, sticking to the range of the original sequence. If you're sidechaining to multiple sequencers this way, things get dynamic & wild.
+
+An interesting behavior of this is that notes are played in sequence, without any concept of where it is in the sequencer pattern. So if the sequencer has 4 notes, and you're holding 3 notes on your keyboard, then things are different every other loop of the sequence. Example: Sequence is `C4 D4 E4 F4`. You are holding `F#5 G#5 A#5`. The output will be like, `F#5 G#5 A#5 F#5 | G#5 A#5 F#5 G#5 ` etc.
+
+
 ## Random Mode
+
+For each sequenced note, plays a randomly chosen note that you're playing on your keyboard. With octave restrict enabled, it at least tries to keep to the range of the original sequence.
+
+I haven't found a good use for this but it's here for completeness.
 
 ## As Played Mode
 
+Outputs the exact chord you're playing on your keyboard, for every note of the sequenced pattern. Basically you get what you're playing, but snapped to the rhythm of the sequencer. It's effectively a quantizer.
 
 
 # sequencer
