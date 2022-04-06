@@ -15,7 +15,7 @@ Welcome to the digifujam wiki!
 
 
 
-# Sequencer Arpeggiator Modes
+# Sequencer Mapping / Arpeggiator Modes
 
 A step sequencer is not an arpeggiator, but 7jam's sequencer is flexible enough that it can be transformed to do an arpeggiator's job,
 and a lot of things in between. The green area of the sequencer toolbar is where this is configured.
@@ -117,6 +117,37 @@ I haven't found a good use for this but it's here for completeness.
 
 Outputs the exact chord you're playing on your keyboard, for every note of the sequenced pattern. Basically you get what you're playing, but snapped to the rhythm of the sequencer. It's effectively a quantizer.
 
+
+# Sequencer Latching Modes
+
+All the arpeggiation / mapping modes except `Sequencer mode` depend on you playing your keyboard for MIDI input, in order to perform a mapping. There are various ways of "holding" or "latching" the notes you're playing, so you can take your hand off the keyboard and keep your mapping going.
+
+## Off
+
+Notes do not latch. You can use the sustain pedal of course, but you'll also be sustaining the instrument's playing notes.
+
+## Play sequencer
+
+Like `OFF` mode, but when you aren't playing notes, the sequence plays as-written.
+
+## Sustain pedal latch
+
+The problem with using a sustain pedal to latch notes is that the synthesizer will also sustain its notes, which is unlikely what you want. This mode disables the sustain pedal in your instrument, so you're free to use it for latching notes.
+
+## Sustain pedal latch + Sequencer
+
+Same as `Sustain pedal latch` but when all notes are off, the sequence plays as-written.
+
+## Auto
+
+Sustain pedal is not used for latching. Instead, keys you play are "sticky". You can just press a chord, let it go, and it keeps playing. There is more magic to it than that but it should be intuitive.
+
+To release all notes, double-tap any key.
+
+
+## Auto + Sequencer
+
+Same as `Auto` mode, but when all notes are off, the sequence plays as-written.
 
 # sequencer
 
