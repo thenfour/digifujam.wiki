@@ -126,7 +126,9 @@ A specific practical example: Someone is playing big piano chords but you can't 
 
 There are a couple ways to do this.
 
-First, the least obvious but most useful: <kbd>SHIFT<kbd>+<kbd>Click</kbd> the little blue sequencer indicator to set the seq sidechain to the instrument you're holding. It will switch from blue to red, and you now feed MIDI input to that sequencer. This only is available when all of the following conditions pass:
+## First, the least obvious but most useful
+
+<kbd>SHIFT</kbd>+<kbd>Click</kbd> the little blue sequencer indicator to set the seq sidechain to the instrument you're holding. It will switch from blue to red, and you now feed MIDI input to that sequencer. This only is available when all of the following conditions pass:
 
 1. You're controlling an instrument
 2. The other instrument is not being controlled by anyone
@@ -139,8 +141,18 @@ See above:
 * Acoustic pianos has a dotted border: This means it's a sidechain input source.
 * Electric Pianos is in sequencer mode (green indicator); cannot be sidechained.
 * Acoustic guitars has a gray indicator meaning the sequencer is turned off
-* Electric Guitars has a blue indicator so it can be sidechained by <kbd>SHIFT<kbd>+<kbd>Click</kbd>
+* Electric Guitars has a blue indicator so it can be sidechained by <kbd>SHIFT</kbd>+<kbd>Click</kbd>
 * Brass Solo has a red indicator; its input is sidechained (in this example, from Acoustic pianos)
+
+Note: <kbd>CTRL</kbd>+<kbd>Click</kbd> the indicator to reset it and stop sidechaining for that instrument.
+
+## From the sequencer editor
+
+![image](https://user-images.githubusercontent.com/3672094/161996966-96f9bf26-c316-4429-95cf-3f74b935980b.png)
+
+Here, sidechain is enabled, indicated by the red `SC` button. Click to set the MIDI input to some other instrument. <kbd>CTRL</kbd>+<kbd>Click</kbd> to reset it and stop listening to other instruments for MIDI input.
+
+
 
 
 # Sequencer Latching Modes
