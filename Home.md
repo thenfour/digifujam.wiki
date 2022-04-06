@@ -30,7 +30,7 @@ This is the basic sequencer mode, it's a looping step sequencer. It plays the no
 
 ## Transposing Sequencer Mode
 
-This plays the sequence as it's written, except transposed to the key you are playing on your keyboard. You can specify a base note (if the pattern is in C, then base note would be C).
+This plays the sequence as it's written, except the whole sequence gets transposed to the key you are playing on your keyboard. You can specify a base note (if the pattern is in C, then base note would be C).
 
 ![image](https://user-images.githubusercontent.com/3672094/161980855-66b4fd12-0120-43ed-b01b-6ace222967b5.png)
 
@@ -38,6 +38,42 @@ This plays the sequence as it's written, except transposed to the key you are pl
 For example if you write a bassline in C, set the base note to C4. When you play C4 on your keyboard, the sequence plays as it's written. If you play D4, the sequence gets transposed up 1 whole tone so it's now in D.
 
 If you're playing multiple notes on your keyboard, the lowest note will be used in this calculation.
+
+This would be useful if you really want to specify transposition by playing a single note. If you want the sequence to follow a whole harmonic scale, then you can choose either `Chord Scale`, `Transposing Chord Scale`, `Spread`, `Fill Up`, or `Fill Down` modes.
+
+## Chord Scale Mode
+
+The chord you play on your keyboard determines the allowed notes in the "scale", and individual sequencer notes are adjusted to conform to that scale. It does not therefore matter which octave you play your chord in; sequenced notes will never move more than 6 semitones away from their original location. That's why the "octave restrict" button is not available in this mode.
+
+Examples:
+
+* A sequence like `C4 D4 E4`. You hold on your keyboard `C4 D4 Eb4`. The resulting sequence will output `C4 D4 Eb4`. The `E` got adjusted to `Eb`.
+* A sequence like `C4 D4`. You hold on your keyboard `D5 F#5`. The resulting sequence will output `D5 F#5`. Both notes got adjusted. Octave did not change despite playing higher on your keyboard.
+* A sequence like `C4 D4`. You hold on your keyboard `C4`. The resulting sequence will output `C4`. Both notes' nearest "chord tone" is `C4`.
+
+This is geared towards accompaniment or melody parts, where you just want to be able to conform to a scale, and want to keep the original sequencer note as closely as possible.
+
+## Transposing Chord Scale Mode
+
+This combines `Chord Scale` and `Transposing Sequencer` modes together. The sequence is transposed based on your lowest playing note, and then each individual note is adjusted to conform to one of the notes you're playing on your keyboard.
+
+This would be good for bass lines, where the base note is very important to changing harmony.
+
+
+
+## Spread Mode
+
+## Fill Upwards Mode
+
+## Fill Downwards Mode
+
+## Arpeggiator modes
+
+## Random Mode
+
+## As Played Mode
+
+
 
 # sequencer
 
