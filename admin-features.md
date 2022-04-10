@@ -15,3 +15,4 @@ probably other stuff... well there's no 1-click way to do this but it's possible
 3. change the roomID to the one you want to paste to.
 4. Paste the edited server state. bam.
 
+This will only work when the instrument closets are exactly the same. Otherwise I have no idea what would happen, and should be tested in dev first.
