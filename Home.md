@@ -161,6 +161,10 @@ To release all notes, double-tap any key.
 
 # moderation features
 
+# admin features
+
+[[admin features]]
+
 # discord integration
 
 # hotkeys
