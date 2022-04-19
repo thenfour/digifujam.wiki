@@ -1,5 +1,11 @@
 Welcome to the digifujam wiki!
 
+This is not even a work in progress, it's barely started. If you have a specific question, please contact me in one of these ways:
+
+* [discord](https://discord.gg/SgjTu5zd)
+* [twitter](https://twitter.com/tenfour2)
+* [submit a github issue](https://github.com/thenfour/digifujam/issues)
+
 # intro
 
 * dance
