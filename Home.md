@@ -191,35 +191,42 @@ moderators can set extra CSS classes on graffiti items. Below is a full list of 
 The 8 "registers" (`RX`, `RY`, `RZ`, `RW`, `RS`, `RT`, `RU`, `RV`) are meant to be usable by CSS classes to make continual changes to things. So CSS classes can use them as they wish, which is why they're not named something more meaningful. They're truly generic variables for mods to set.
 
 
+|                             | RX      | RY            | RZ       | RW      | RS         | RT         | RU         | RV      |
+|-----------------------------|---------|---------------|----------|---------|------------|------------|------------|---------|
+| upFacingRotateAnim          |         |               |          |         |            |            |            |         |
+| frontFacingRotateAnim       |         |               |          |         |            |            |            |         |
+| rightFacingRotateAnim       |         |               |          |         |            |            |            |         |
+| leftFacingRotateAnim        |         |               |          |         |            |            |            |         |
+| nofilter                    |         |               |          |         |            |            |            |         |
+| hueRotateAnim               |         |               |          |         |            |            |            |         |
+| jacuzziFloating             | speed   | Y movement    | rotation |         |            |            |            |         |
+| floatingSign3D_LeftFacing   | speed   | perspective   | rotation |         |            |            |            |         |
+| floatingSign3D_RightFacing  | speed   | perspective   | rotation |         |            |            |            |         |
+| floatingSign3D_FrontFacing  | speed   | perspective   | rotation |         |            |            |            |         |
+| solidColor                  |         |               |          |         | hue        | saturation | brightness |         |
+| solidColorHueAnim           |         |               |          |         | hue speed  | saturation | brightness |         |
+| softLight                   |         |               |          |         |            |            |            |         |
+| overlay                     |         |               |          |         |            |            |            |         |
+| hidden                      |         |               |          |         |            |            |            |         |
+| straight                    |         |               |          |         |            |            |            |         |
+| monofont                    |         |               |          |         |            |            |            |         |
+| sansfont                    |         |               |          |         |            |            |            |         |
+| dynamicFontSize             |         |               |          |         |            |            |            |         |
+| vanillaInfoBox              |         |               |          |         |            |            |            |         |
+| performersOnly              |         |               |          |         |            |            |            |         |
+| opacityRX                   | opacity |               |          |         |            |            |            |         |
+| opacityRY                   |         | opacity       |          |         |            |            |            |         |
+| opacityRZ                   |         |               | opacity  |         |            |            |            |         |
+| opacityRW                   |         |               |          | opacity |            |            |            |         |
+| opacityRV                   |         |               |          |         |            |            |            | opacity |
+| spotlightAnim_UpFacing      | X movement | Y movement | speed    |         |            |            |            |         |
+| spotlightAnim_LeftFacing    | X movement | Y movement | speed    |         |            |            |            |         |
+| spotlightAnim_RightFacing   | X movement | Y movement | speed    |         |            |            |            |         |
+| spotlightAnim_FrontFacing   | X movement | Y movement | speed    |         |            |            |            |         |
 
-|                             | RX      | RY          | RZ       | RW  | RS         | RT         | RU         | RV |
-|-----------------------------|---------|-------------|----------|-----|------------|------------|------------|----|
-| upFacingRotateAnim          |         |             |          |     |            |            |            |    |
-| frontFacingRotateAnim       |         |             |          |     |            |            |            |    |
-| rightFacingRotateAnim       |         |             |          |     |            |            |            |    |
-| leftFacingRotateAnim        |         |             |          |     |            |            |            |    |
-| nofilter                    |         |             |          |     |            |            |            |    |
-| hueRotateAnim               |         |             |          |     |            |            |            |    |
-| jacuzziFloating             | speed   | Y movement  | rotation |     |            |            |            |    |
-| floatingSign3D_LeftFacing   | speed   | perspective | rotation |     |            |            |            |    |
-| floatingSign3D_RightFacing  | speed   | perspective | rotation |     |            |            |            |    |
-| floatingSign3D_FrontFacing  | speed   | perspective | rotation |     |            |            |            |    |
-| solidColor                  |         |             |          |     | hue        | saturation | brightness |    |
-| solidColorHueAnim           |         |             |          |     | hue speed  | saturation | brightness |    |
-| softLight                   |         |             |          |     |            |            |            |    |
-| overlay                     |         |             |          |     |            |            |            |    |
-| hidden                      |         |             |          |     |            |            |            |    |
-| straight                    |         |             |          |     |            |            |            |    |
-| monofont                    |         |             |          |     |            |            |            |    |
-| sansfont                    |         |             |          |     |            |            |            |    |
-| dynamicFontSize             |         |             |          |     |            |            |            |    |
-| vanillaInfoBox              |         |             |          |     |            |            |            |    |
-| performersOnly              |         |             |          |     |            |            |            |    |
-| opacityRX                   | opacity |             |          |     |            |            |            |    |
-| opacityRY                   |         | opacity     |          |     |            |            |            |    |
-| opacityRZ                   |         |             | opacity  |     |            |            |            |    |
-| opacityRW                   |         |             |          | opacity |            |            |            |    |
-| opacityRV                   |         |             |          |     |            |            |            | opacity |
+
+
+
 
 NOTE: by default, graffiti tend to have some default styling like a dropshadow. So if you're adding decoration to a room that shouldn't have this, use `nofilter`.
 
