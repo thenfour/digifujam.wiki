@@ -206,7 +206,6 @@ The 8 "registers" (`RX`, `RY`, `RZ`, `RW`, `RS`, `RT`, `RU`, `RV`) are meant to 
 | floatingSign3D_FrontFacing  | speed   | perspective | rotation |     |            |            |            |    |
 | solidColor                  |         |             |          |     | hue        | saturation | brightness |    |
 | solidColorHueAnim           |         |             |          |     | hue speed  | saturation | brightness |    |
-| opacityRX                   | opacity |             |          |     |            |            |            |    |
 | softLight                   |         |             |          |     |            |            |            |    |
 | overlay                     |         |             |          |     |            |            |            |    |
 | hidden                      |         |             |          |     |            |            |            |    |
@@ -216,13 +215,13 @@ The 8 "registers" (`RX`, `RY`, `RZ`, `RW`, `RS`, `RT`, `RU`, `RV`) are meant to 
 | dynamicFontSize             |         |             |          |     |            |            |            |    |
 | vanillaInfoBox              |         |             |          |     |            |            |            |    |
 | performersOnly              |         |             |          |     |            |            |            |    |
-| opacityRX                   |         |             |          |     |            |            |            |    |
-| opacityRY                   |         |             |          |     |            |            |            |    |
-| opacityRZ                   |         |             |          |     |            |            |            |    |
-| opacityRW                   |         |             |          |     |            |            |            |    |
-| opacityRV                   |         |             |          |     |            |            |            |    |
+| opacityRX                   | opacity |             |          |     |            |            |            |    |
+| opacityRY                   |         | opacity     |          |     |            |            |            |    |
+| opacityRZ                   |         |             | opacity  |     |            |            |            |    |
+| opacityRW                   |         |             |          | opacity |            |            |            |    |
+| opacityRV                   |         |             |          |     |            |            |            | opacity |
 
-
+NOTE: by default, graffiti tend to have some default styling like a dropshadow. So if you're adding decoration to a room that shouldn't have this, use `nofilter`.
 
 
 
