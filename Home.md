@@ -177,6 +177,17 @@ To release all notes, double-tap any key.
 
 # error reporting features
 
+```
+?log=1
+ALT+1
+```
+
+# graffiti
+
+## extra CSS styles, and control registers
+
+
+
 # latency
 ## monitoring
 ## Windows 10
