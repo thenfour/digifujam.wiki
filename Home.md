@@ -186,6 +186,44 @@ ALT+1
 
 ## extra CSS styles, and control registers
 
+moderators can set extra CSS classes on graffiti items. Below is a full list of options. Not all classes are available in every room. Not all classes play nicely when combined with other classes. Behaviors are not guaranteed to work in the future as i make tweaks to the graffiti system.
+
+The 8 "registers" (`RX`, `RY`, `RZ`, `RW`, `RS`, `RT`, `RU`, `RV`) are meant to be usable by CSS classes to make continual changes to things. So CSS classes can use them as they wish, which is why they're not named something more meaningful. They're truly generic variables for mods to set.
+
+
+
+|                             | RX      | RY          | RZ       | RW  | RS         | RT         | RU         | RV |
+|-----------------------------|---------|-------------|----------|-----|------------|------------|------------|----|
+| upFacingRotateAnim          |         |             |          |     |            |            |            |    |
+| frontFacingRotateAnim       |         |             |          |     |            |            |            |    |
+| rightFacingRotateAnim       |         |             |          |     |            |            |            |    |
+| leftFacingRotateAnim        |         |             |          |     |            |            |            |    |
+| nofilter                    |         |             |          |     |            |            |            |    |
+| hueRotateAnim               |         |             |          |     |            |            |            |    |
+| jacuzziFloating             | speed   | Y movement  | rotation |     |            |            |            |    |
+| floatingSign3D_LeftFacing   | speed   | perspective | rotation |     |            |            |            |    |
+| floatingSign3D_RightFacing  | speed   | perspective | rotation |     |            |            |            |    |
+| floatingSign3D_FrontFacing  | speed   | perspective | rotation |     |            |            |            |    |
+| solidColor                  |         |             |          |     | hue        | saturation | brightness |    |
+| solidColorHueAnim           |         |             |          |     | hue speed  | saturation | brightness |    |
+| opacityRX                   | opacity |             |          |     |            |            |            |    |
+| softLight                   |         |             |          |     |            |            |            |    |
+| overlay                     |         |             |          |     |            |            |            |    |
+| hidden                      |         |             |          |     |            |            |            |    |
+| straight                    |         |             |          |     |            |            |            |    |
+| monofont                    |         |             |          |     |            |            |            |    |
+| sansfont                    |         |             |          |     |            |            |            |    |
+| dynamicFontSize             |         |             |          |     |            |            |            |    |
+| vanillaInfoBox              |         |             |          |     |            |            |            |    |
+| performersOnly              |         |             |          |     |            |            |            |    |
+| opacityRX                   |         |             |          |     |            |            |            |    |
+| opacityRY                   |         |             |          |     |            |            |            |    |
+| opacityRZ                   |         |             |          |     |            |            |            |    |
+| opacityRW                   |         |             |          |     |            |            |            |    |
+| opacityRV                   |         |             |          |     |            |            |            |    |
+
+
+
 
 
 # latency
