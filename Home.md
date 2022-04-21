@@ -191,6 +191,7 @@ moderators can set extra CSS classes on graffiti items. Below is a full list of 
 The 8 "registers" (`RX`, `RY`, `RZ`, `RW`, `RS`, `RT`, `RU`, `RV`) are meant to be usable by CSS classes to make continual changes to things. So CSS classes can use them as they wish, which is why they're not named something more meaningful. They're truly generic variables for mods to set.
 
 
+
 |                             | RX      | RY            | RZ       | RW      | RS         | RT         | RU         | RV      |
 |-----------------------------|---------|---------------|----------|---------|------------|------------|------------|---------|
 | upFacingRotateAnim          |         |               |          |         |            |            |            |         |
@@ -223,6 +224,10 @@ The 8 "registers" (`RX`, `RY`, `RZ`, `RW`, `RS`, `RT`, `RU`, `RV`) are meant to 
 | spotlightAnim_LeftFacing    | X movement | Y movement | speed    |         |            |            |            |         |
 | spotlightAnim_RightFacing   | X movement | Y movement | speed    |         |            |            |            |         |
 | spotlightAnim_FrontFacing   | X movement | Y movement | speed    |         |            |            |            |         |
+| radioPeakScaleRW            |            |            |          | scale   |            |            |            |         |
+| radioPeakScaleRV            |            |            |          |         |            |            |            | scale   |
+
+
 
 
 
