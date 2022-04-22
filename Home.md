@@ -192,6 +192,7 @@ The 8 "registers" (`RX`, `RY`, `RZ`, `RW`, `RS`, `RT`, `RU`, `RV`) are meant to 
 
 
 
+
 |                             | RX      | RY            | RZ       | RW      | RS         | RT         | RU         | RV      |
 |-----------------------------|---------|---------------|----------|---------|------------|------------|------------|---------|
 | upFacingRotateAnim          |         |               |          |         |            |            |            |         |
@@ -220,14 +221,12 @@ The 8 "registers" (`RX`, `RY`, `RZ`, `RW`, `RS`, `RT`, `RU`, `RV`) are meant to 
 | opacityRZ                   |         |               | opacity  |         |            |            |            |         |
 | opacityRW                   |         |               |          | opacity |            |            |            |         |
 | opacityRV                   |         |               |          |         |            |            |            | opacity |
-| spotlightAnim_UpFacing      | X movement | Y movement | speed    |         |            |            |            |         |
-| spotlightAnim_LeftFacing    | X movement | Y movement | speed    |         |            |            |            |         |
-| spotlightAnim_RightFacing   | X movement | Y movement | speed    |         |            |            |            |         |
-| spotlightAnim_FrontFacing   | X movement | Y movement | speed    |         |            |            |            |         |
+| spotlightAnim_UpFacing      | X movement | Y movement | speed    | rot extent |            |            |            |         |
+| spotlightAnim_LeftFacing    | X movement | Y movement | speed    | rot extent |            |            |            |         |
+| spotlightAnim_RightFacing   | X movement | Y movement | speed    | rot extent |            |            |            |         |
+| spotlightAnim_FrontFacing   | X movement | Y movement | speed    | rot extent |            |            |            |         |
 | radioPeakScaleRW            |            |            |          | scale   |            |            |            |         |
 | radioPeakScaleRV            |            |            |          |         |            |            |            | scale   |
-
-
 
 
 
