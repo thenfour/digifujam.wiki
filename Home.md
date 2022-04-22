@@ -221,12 +221,19 @@ The 8 "registers" (`RX`, `RY`, `RZ`, `RW`, `RS`, `RT`, `RU`, `RV`) are meant to 
 | opacityRZ                   |         |               | opacity  |         |            |            |            |         |
 | opacityRW                   |         |               |          | opacity |            |            |            |         |
 | opacityRV                   |         |               |          |         |            |            |            | opacity |
-| spotlightAnim_UpFacing      | X movement | Y movement | speed    | rot extent |            |            |            |         |
-| spotlightAnim_LeftFacing    | X movement | Y movement | speed    | rot extent |            |            |            |         |
-| spotlightAnim_RightFacing   | X movement | Y movement | speed    | rot extent |            |            |            |         |
-| spotlightAnim_FrontFacing   | X movement | Y movement | speed    | rot extent |            |            |            |         |
+| spotlightAnim_UpFacing_360  | X movement | Y movement | speed    |         |            |            |            |         |
+| spotlightAnim_LeftFacing_360 | X movement | Y movement | speed   |         |            |            |            |         |
+| spotlightAnim_RightFacing_360 | X movement | Y movement | speed  |         |            |            |            |         |
+| spotlightAnim_FrontFacing_360 | X movement | Y movement | speed  |         |            |            |            |         |
+| spotlightAnim_UpFacing_rot  | X movement | Y movement | speed    |         |            |            |            |         |
+| spotlightAnim_LeftFacing_rot | X movement | Y movement | speed   | rot extent |            |            |            |         |
+| spotlightAnim_RightFacing_rot | X movement | Y movement | speed  | rot extent |            |            |            |         |
+| spotlightAnim_FrontFacing_rot | X movement | Y movement | speed  | rot extent |            |            |            |         |
 | radioPeakScaleRW            |            |            |          | scale   |            |            |            |         |
 | radioPeakScaleRV            |            |            |          |         |            |            |            | scale   |
+
+
+
 
 
 
