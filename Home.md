@@ -231,6 +231,7 @@ The 8 "registers" (`RX`, `RY`, `RZ`, `RW`, `RS`, `RT`, `RU`, `RV`) are meant to 
 | spotlightAnim_FrontFacing_rot | X movement | Y movement | speed  | rot extent |            |            |            |         |
 | radioPeakScaleRW            |            |            |          | scale   |            |            |            |         |
 | radioPeakScaleRV            |            |            |          |         |            |            |            | scale   |
+| overAvatars                 |            |            |          |         |            |            |            |         |
 
 
 
