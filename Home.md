@@ -249,3 +249,9 @@ NOTE: by default, graffiti tend to have some default styling like a dropshadow. 
 ## Windows 10
 
 go to control panel sound settings, select device, "configure", and make sure you're on Stereo (not surround).
+
+
+# why not do feature X/Y/Z
+
+* tempo-synced delay time. web audio's delay does not transition delay time smoothly. so as bpm changes you would hear glitches and crackles. Still a possibility, but that's the rationale for not being done yet.
+
