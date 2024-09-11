@@ -161,7 +161,7 @@ To release all notes, double-tap any key.
 
 # radio
 
-[[Guido to the Radio]]
+[[Radio]]
 
 # persistent identity
 
