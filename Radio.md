@@ -15,6 +15,7 @@ Rooms have a fixed equalizer & metadata display. Enable these with the admin con
 <img width="1209" alt="image" src="https://github.com/user-attachments/assets/1510a9a8-48ba-4b3b-bedb-2c61d0fed768">
 
 2. Set the following settings:
+  * Type: Icecast 2
   * Host: `radio.7jam.io`
   * Port: `42200`
   * Login: `source`
