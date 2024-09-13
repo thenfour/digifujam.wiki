@@ -19,6 +19,7 @@ Rooms have a fixed equalizer & metadata display. Enable these with the admin con
   * Host: `radio.7jam.io`
   * Port: `42200`
   * Login: `source`
+  * Mount: `/7jam`
   * Password: the password
   * Format (under "Encoding"): Ogg Vorbis
 
