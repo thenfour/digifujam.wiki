@@ -8,7 +8,7 @@ Rooms have a fixed equalizer & metadata display. Enable these with the admin con
 
 [TODO]
 
-## Streaming to 7jam from Mixxx (Windows, Linux, MacOS)
+## Streaming to 7jam from [Mixxx](https://mixxx.org/) (Windows, Linux, MacOS)
 
 1. In Mixxx settings, under Live Broadcasting, create a new Connection.
 
@@ -31,7 +31,7 @@ Rooms have a fixed equalizer & metadata display. Enable these with the admin con
 
 ## Streaming to 7jam manually with IceS and curl (Linux, MacOS, requires terminal)
 
-For a more barebones approach, you can stream directly using Icecast's own project, IceS.Download and extract the package, which will create a folder called `ices-3.0.2`. From a terminal, run:
+For a more barebones approach, you can stream directly using Icecast's own project, IceS. Download and extract the package from https://icecast.org/ices/ , which will create a folder called `ices-3.0.2`. From a terminal, run:
 
 ```bash
 $ cd path/to/where/you/extracted/ices-3.0.2
